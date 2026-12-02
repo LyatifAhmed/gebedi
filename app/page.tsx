@@ -48,6 +48,16 @@ const orgJsonLd = {
   parentOrganization: {
     "@type": "Organization",
     name: "BetaOffice Ltd",
+    legalName: "BetaOffice Ltd",
+    url: "https://betaoffice.uk/",
+    sameAs: ["https://find-and-update.company-information.service.gov.uk/company/16274319"],
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "66 Paul Street",
+      addressLocality: "London",
+      postalCode: "EC2A 4NA",
+      addressCountry: "GB",
+    },
   },
 };
 

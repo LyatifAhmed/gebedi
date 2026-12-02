@@ -35,7 +35,7 @@ export default function FounderSection() {
                 Latif Ahmed
               </div>
               <div className="mt-1 text-sm text-slate-500">
-                Founder · Generation Beta Digital Ltd
+                Founder · BetaOffice Ltd
               </div>
             </div>
           </div>

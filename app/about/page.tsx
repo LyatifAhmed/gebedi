@@ -211,8 +211,7 @@ export default function AboutPage() {
                 </h2>
 
                 <p className="mt-6 text-base leading-8 text-slate-600 md:text-lg">
-                  Gebedi was founded by Latif Ahmed, founder of Generation Beta
-                  Digital Ltd. The company is shaped by hands-on experience
+                  Gebedi was founded by Latif Ahmed, founder of BetaOffice Ltd. The company is shaped by hands-on experience
                   building digital products, service businesses, SEO structures,
                   payment flows, customer systems and operational infrastructure.
                 </p>
